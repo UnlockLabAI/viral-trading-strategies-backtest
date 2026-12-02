@@ -1,6 +1,6 @@
 # Unlock Lab: 14 trading strategies, tested
 
-This is the code, locked judging rules and saved result summaries for the Unlock Lab video testing mechanical versions of 14 public YouTube trading strategies. Start with the video: [VIDEO LINK TO BE ADDED]. The strategy code uses the original experiment IDs.
+This is the code, locked judging rules and saved result summaries for the Unlock Lab video testing mechanical versions of 14 public YouTube trading strategies. Start with the video: https://youtu.be/s2eL2gYJTQc. The strategy code uses the original experiment IDs.
 
 Spoiler warning: the results below give away the ending of the video.
 
